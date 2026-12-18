@@ -38,5 +38,5 @@ bunx playwright show-report
 - Akun, password, dan data pada `.env.example` adalah dummy untuk latihan lokal, **tidak untuk production**.
 - Tes #03 menambah produk ke database, sehingga data bertambah ketika tes dijalankan berulang.
 - Jangan gunakan `docker compose down -v` kecuali memang ingin menghapus volume MySQL latihan.
-- Workflow GitHub Actions `workflow_dispatch` hanya dijalankan manual agar tidak otomatis memakai menit runner setiap push.
+- Workflow GitHub Actions menjalankan tes E2E otomatis pada setiap push dan pull request; workflow juga bisa dijalankan manual dari tab Actions.
 - Pengujian Playwright membutuhkan **browser** dan aplikasi yang sudah berjalan; `bun test` bukan pengganti `bunx playwright test`.
